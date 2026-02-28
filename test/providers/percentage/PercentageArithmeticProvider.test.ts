@@ -204,6 +204,14 @@ describe("PEMDAS", () => {
 			new NumberResult(30)
 		);
 	});
+
+	test("100 * 40% + 100 * 65% + 50", () => {
+		expectProviderResultAndType<NumberResult>(
+			provider,
+			"100 * 40% + 100 * 65% + 50",
+			new NumberResult(155)
+		);
+	});
 });
 
 describe("Percentage Of", () => {

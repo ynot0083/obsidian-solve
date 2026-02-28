@@ -10,6 +10,10 @@ PercentageArithmetic <: BasicArithmetic {
         
     Primitive 
         += percentage
+
+    modulo
+      := caseInsensitive<"modulo">
+      | caseInsensitive<"mod">
         
     PercentageOf
     	= percentage caseInsensitive<"of"> number 
